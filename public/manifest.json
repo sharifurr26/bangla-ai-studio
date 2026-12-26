@@ -1,0 +1,11 @@
+{
+  "name": "বাংলা AI Studio",
+  "short_name": "বাংলা স্টুডিও",
+  "description": "বিনামূল্যে ও মোবাইল-বান্ধব বাংলা শিক্ষামূলক ভিডিও তৈরির ওয়েব অ্যাপ্লিকেশন",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF9F5",
+  "theme_color": "#0F5C4D",
+  "lang": "bn",
+  "orientation": "portrait"
+}
